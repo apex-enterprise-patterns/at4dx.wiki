@@ -1,6 +1,6 @@
 Welcome to the "Advanced Techniques to Adopt SalesforceDX Unlocked Packages" wiki!
 
-Here you will find information related to @ImJohnMDaniel and @Stohn777's efforts to implement SalesforceDX Unlocked Packages.
+Here you will find information related to [@ImJohnMDaniel](https://twitter.com/ImJohnMDaniel) and [@Stohn777](https://twitter.com/stohn777)'s efforts to implement SalesforceDX Unlocked Packages.
 
 # Topics
 ## FFLIB Application Factory Injection

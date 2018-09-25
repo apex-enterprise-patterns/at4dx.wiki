@@ -3,7 +3,7 @@ Welcome to the "Advanced Techniques to Adopt SalesforceDX Unlocked Packages" wik
 Here you will find information related to [@ImJohnMDaniel](https://twitter.com/ImJohnMDaniel) and [@Stohn777](https://twitter.com/stohn777)'s efforts to implement SalesforceDX Unlocked Packages.
 
 # Topics
-## FFLIB Application Factory Injection
+## [[Application Factory Injection|Application-Factory-Injection]]
 ## [[Selector Field Injection|Selector-Field-Injection]]
 ## [[Domain Process Injection|Domain-Process-Injection]]
 ## [[Test Data Builder Field Injection|Test-Data-Builder-Field-Injection]]

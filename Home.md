@@ -8,8 +8,8 @@ Here you will find information related to [@ImJohnMDaniel](https://twitter.com/I
 ## [[Domain Process Injection|Domain-Process-Injection]]
 ## [[Test Data Builder Field Injection|Test-Data-Builder-Field-Injection]]
 ## [[Subscription Based Platform Events|Subscription-Based-Platform-Events]]
-
-
+<br/>
+<br/>
 # Related Topics
 ## [[Force DI Binding Pattern|Force-DI-Binding-Pattern]]
 ## [[Force DI Module Pattern|Force-DI-Module-Pattern]]

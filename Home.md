@@ -2,6 +2,7 @@ Welcome to the "Advanced Techniques to Adopt SalesforceDX Unlocked Packages" wik
 
 Here you will find information related to [@ImJohnMDaniel](https://twitter.com/ImJohnMDaniel) and [@Stohn777](https://twitter.com/stohn777)'s efforts to implement SalesforceDX Unlocked Packages.
 
+[Dreamforce 2018 presentation (Salesforce)[(https://www.salesforce.com/video/3621083/)
 [Dreamforce 2018 slidedeck (pdf)](https://drive.google.com/open?id=1YQU3z6YJmDaTUeAu4X8KHGABaKp_Lg3a)
 
 # Topics

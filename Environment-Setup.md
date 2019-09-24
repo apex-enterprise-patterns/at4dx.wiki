@@ -8,15 +8,36 @@ As mentioned elsewhere, this codebase is dependent on other open source framewor
 * [FinancialForce's Apex Mocks Framework](#install-apexmocks)
 * [FinancialForce's Apex Common Framework](#install-apex-common)
 * [Force-DI Framework](#install-force-di)
+* [Install The AT4DX code](#install-the-at4dx-code)
 
-Each of these must be installed before the source code from this project can be deployed to a scratch org.
+### Prerequisites
+Using the SalesforceDX custom plugin ["shane-sfdx-plugins"](https://github.com/mshanemc/shane-sfdx-plugins) will be the simplest way to accomplish this. If you need to install this plugin, execute the following:
+* sfdx plugins:install shane-sfdx-plugins
+
+Setup the scratch org
+* sfdx force:org:create -a myScratchOrg -f config/project-scratch-def.json 
+
+Each of the following frameworks must be installed before the source code from this project can be deployed to a scratch org.
 ### Install ApexMocks
-### Install Apex Common
-### Install Force-DI
-You can install the [[Force-DI Framework|ForceDI-Framework]] project via the Salesforce DX CLI as shown below.  Using the SalesforceDX custom plugin ["shane-sfdx-plugins"](https://github.com/mshanemc/shane-sfdx-plugins) will be the simplest way to accomplish this. 
+Install the fflib-apex-mocks project
+* sfdx shane:github:src:install -g financialforcedev -r fflib-apex-mocks -u myScratchOrg
 
-Execute the following commands on your scratch org:
+### Install Apex Common
+Install the fflib-apex-commons project
+* sfdx shane:github:src:install -g financialforcedev -r fflib-apex-common -p fflib/src -u myScratchOrg
+
+### Install Force-DI
+Install the force-di project
+* sfdx shane:github:forceapp:install -g afawcett -r force-di -p force-di -u myScratchOrg
+
+Here is the full command list:
 ~~~~
-sfdx plugins:install shane-sfdx-plugins -u myScratchOrg
-sfdx shane:github:package:install -g afawcett -r force-di -u myScratchOrg
+sfdx force:org:create -a myScratchOrg -f config/project-scratch-def.json 
+sfdx shane:github:src:install -g financialforcedev -r fflib-apex-mocks -u myScratchOrg
+sfdx shane:github:src:install -g financialforcedev -r fflib-apex-common -p fflib/src -u myScratchOrg
+sfdx shane:github:forceapp:install -g afawcett -r force-di -p force-di -u myScratchOrg
 ~~~~
+
+### Install The AT4DX code 
+Simply push the code to the scratch org
+* sfdx force:source:push

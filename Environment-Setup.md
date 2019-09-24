@@ -28,14 +28,14 @@ Install the fflib-apex-commons project
 
 ### Install Force-DI
 Install the force-di project
-* sfdx shane:github:forceapp:install -c -g afawcett -r force-di -p force-di -u myScratchOrg
+* sfdx shane:github:src:install -c -g afawcett -r force-di -p force-di -u myScratchOrg
 
 Here is the full command list:
 ~~~~
 sfdx force:org:create -a myScratchOrg -f config/project-scratch-def.json 
 sfdx shane:github:src:install -g financialforcedev -r fflib-apex-mocks -u myScratchOrg
 sfdx shane:github:src:install -g financialforcedev -r fflib-apex-common -p fflib/src -u myScratchOrg
-sfdx shane:github:forceapp:install -c -g afawcett -r force-di -p force-di -u myScratchOrg
+sfdx shane:github:src:install -c -g afawcett -r force-di -p force-di -u myScratchOrg
 ~~~~
 
 ### Install The AT4DX code 

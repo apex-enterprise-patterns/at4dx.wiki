@@ -20,22 +20,22 @@ Setup the scratch org
 Each of the following frameworks must be installed before the source code from this project can be deployed to a scratch org.
 ### Install ApexMocks
 Install the fflib-apex-mocks project
-* sfdx shane:github:src:install -g financialforcedev -r fflib-apex-mocks -u myScratchOrg
+* sfdx shane:github:src:install -g apex-enterprise-patterns -r fflib-apex-mocks -u myScratchOrg
 
 ### Install Apex Common
 Install the fflib-apex-commons project
-* sfdx shane:github:src:install -g financialforcedev -r fflib-apex-common -p fflib/src -u myScratchOrg
+* sfdx shane:github:src:install -g apex-enterprise-patterns -r fflib-apex-common -p fflib/src -u myScratchOrg
 
 ### Install Force-DI
 Install the force-di project
-* sfdx shane:github:src:install -c -g afawcett -r force-di -p force-di -u myScratchOrg
+* sfdx shane:github:src:install -c -g apex-enterprise-patterns -r force-di -p force-di -u myScratchOrg
 
 Here is the full command list:
 ~~~~
 sfdx force:org:create -a myScratchOrg -f config/project-scratch-def.json 
-sfdx shane:github:src:install -g financialforcedev -r fflib-apex-mocks -u myScratchOrg
-sfdx shane:github:src:install -g financialforcedev -r fflib-apex-common -p fflib/src -u myScratchOrg
-sfdx shane:github:src:install -c -g afawcett -r force-di -p force-di -u myScratchOrg
+sfdx shane:github:src:install -g apex-enterprise-patterns -r fflib-apex-mocks -u myScratchOrg
+sfdx shane:github:src:install -g apex-enterprise-patterns -r fflib-apex-common -p fflib/src -u myScratchOrg
+sfdx shane:github:src:install -c -g apex-enterprise-patterns -r force-di -p force-di -u myScratchOrg
 ~~~~
 
 ### Install The AT4DX code 

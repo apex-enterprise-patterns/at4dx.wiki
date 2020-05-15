@@ -20,11 +20,11 @@ Setup the scratch org
 Each of the following frameworks must be installed before the source code from this project can be deployed to a scratch org.
 ### Install ApexMocks
 Install the fflib-apex-mocks project
-* sfdx shane:github:src:install -g apex-enterprise-patterns -r fflib-apex-mocks -c -p sfdx-source/apex-mocks -u myScratchOrg
+* sfdx shane:github:src:install -c -g apex-enterprise-patterns -r fflib-apex-mocks -p sfdx-source/apex-mocks -u myScratchOrg
 
 ### Install Apex Common
 Install the fflib-apex-commons project
-* sfdx shane:github:src:install -g apex-enterprise-patterns -r fflib-apex-common -p fflib/src -u myScratchOrg
+* sfdx shane:github:src:install -c -g apex-enterprise-patterns -r fflib-apex-common -p sfdx-source/apex-common -u myScratchOrg
 
 ### Install Force-DI
 Install the force-di project

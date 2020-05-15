@@ -16,5 +16,5 @@ Using Salesforce's Platform Events feature, the Core implementation provides the
 * The distributor then executes each subscriber in a Queueable manner.
 
 ## References:
-* [Sales_PlatformEventsConsumer](https://github.com/ImJohnMDaniel/advanced-techniques-to-adopt-salesforcedx-unlocked-packages/blob/master/sfdx-source/reference-implementation-sales/main/classes/Sales_PlatformEventsConsumer.cls)
-* [PlatformEventDistributor](https://github.com/ImJohnMDaniel/advanced-techniques-to-adopt-salesforcedx-unlocked-packages/blob/master/sfdx-source/core/main/classes/framework-platform-event-distributor/PlatformEventDistributor.cls)
+* [Sales_PlatformEventsConsumer](https://github.com/apex-enterprise-patterns/advanced-techniques-to-adopt-salesforcedx-unlocked-packages/blob/master/sfdx-source/reference-implementation-sales/main/classes/Sales_PlatformEventsConsumer.cls)
+* [PlatformEventDistributor](https://github.com/apex-enterprise-patterns/advanced-techniques-to-adopt-salesforcedx-unlocked-packages/blob/master/sfdx-source/core/main/classes/framework-platform-event-distributor/PlatformEventDistributor.cls)

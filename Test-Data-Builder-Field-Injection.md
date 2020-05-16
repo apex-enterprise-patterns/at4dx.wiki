@@ -11,6 +11,6 @@ Reading from a custom metadata type, a TestDataSupplementer, existing in the cor
 * The Slogan field is populated after the test class calls the TestDataSupplementer, although the test is unaware of any such requirement.  **Note:** This project does not in fact define the Slogan field as required, but the test does not populate the field, although the assertion validates its existence.
 
 ## References:
-* [AccountSupplementationTest](https://github.com/apex-enterprise-patterns/advanced-techniques-to-adopt-salesforcedx-unlocked-packages/blob/master/sfdx-source/reference-implementation-marketing/test/classes/AccountSupplementationTest.cls)
-* [TestDataSupplementer class](https://github.com/apex-enterprise-patterns/advanced-techniques-to-adopt-salesforcedx-unlocked-packages/blob/master/sfdx-source/core/main/classes/framework-test-data-supplementer/TestDataSupplementer.cls)
-* [MarketingFieldsForAccountsSupplementer](https://github.com/apex-enterprise-patterns/advanced-techniques-to-adopt-salesforcedx-unlocked-packages/blob/master/sfdx-source/reference-implementation-marketing/main/classes/supplementers/MarketingFieldsForAccountsSupplementer.cls)
+* [AccountSupplementationTest](https://github.com/apex-enterprise-patterns/at4dx-samplecode/blob/master/sfdx-source/reference-implementation-marketing/test/classes/AccountSupplementationTest.cls)
+* [TestDataSupplementer class](https://github.com/apex-enterprise-patterns/at4dx/blob/master/sfdx-source/core/main/classes/framework-test-data-supplementer/TestDataSupplementer.cls)
+* [MarketingFieldsForAccountsSupplementer](https://github.com/apex-enterprise-patterns/at4dx-samplecode/blob/master/sfdx-source/reference-implementation-marketing/main/classes/supplementers/MarketingFieldsForAccountsSupplementer.cls)

@@ -32,7 +32,7 @@ Install the force-di project
 
 Here is the full command list:
 ~~~~
-sfdx force:org:create -a myScratchOrg -f config/project-scratch-def.json 
+sfdx force:org:create -f config/project-scratch-def.json -a myScratchOrg 
 sfdx shane:github:src:install -c -g apex-enterprise-patterns -r fflib-apex-mocks -p sfdx-source/apex-mocks -u myScratchOrg
 sfdx shane:github:src:install -c -g apex-enterprise-patterns -r fflib-apex-common -p sfdx-source/apex-common -u myScratchOrg
 sfdx shane:github:src:install -c -g apex-enterprise-patterns -r force-di -p force-di -u myScratchOrg

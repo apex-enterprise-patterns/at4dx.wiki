@@ -1,8 +1,8 @@
 # How To Setup Salesforce DX Scratch Org
 ## Create a DX Scratch Org
-There are no special requirements with regards to the type of SalesforceDX scratch org needed to support this project.... just that one is created.
+There are no special requirements with regards to the type of Salesforce scratch org needed to support this project.... just that one is created.
 
-For the remainder of these instructions, we will assume that the your DX Scratch org alias is "myScratchOrg".
+For the remainder of these instructions, we will assume that the your Scratch org alias is "myScratchOrg".
 ## Install All Frameworks
 As mentioned elsewhere, this codebase is dependent on other open source frameworks.  These include:
 * [FinancialForce's Apex Mocks Framework](#install-apexmocks)
@@ -11,7 +11,7 @@ As mentioned elsewhere, this codebase is dependent on other open source framewor
 * [Install The AT4DX code](#install-the-at4dx-code)
 
 ### Prerequisites
-Using the SalesforceDX custom plugin ["shane-sfdx-plugins"](https://github.com/mshanemc/shane-sfdx-plugins) will be the simplest way to accomplish this. If you need to install this plugin, execute the following:
+Using the Salesforce CLI custom plugin ["shane-sfdx-plugins"](https://github.com/mshanemc/shane-sfdx-plugins) will be the simplest way to accomplish this. If you need to install this plugin, execute the following:
 * `sf plugins install shane-sfdx-plugins`
 
 Setup the scratch org

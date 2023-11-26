@@ -12,32 +12,32 @@ As mentioned elsewhere, this codebase is dependent on other open source framewor
 
 ### Prerequisites
 Using the SalesforceDX custom plugin ["shane-sfdx-plugins"](https://github.com/mshanemc/shane-sfdx-plugins) will be the simplest way to accomplish this. If you need to install this plugin, execute the following:
-* sfdx plugins:install shane-sfdx-plugins
+* `sf plugins install shane-sfdx-plugins`
 
 Setup the scratch org
-* sfdx force:org:create -a myScratchOrg -f config/project-scratch-def.json 
+* `sf org create scratch --wait 30 --duration-days 2 --definition-file config/project-scratch-def.json --alias myScratchOrg`
 
 Each of the following frameworks must be installed before the source code from this project can be deployed to a scratch org.
 ### Install ApexMocks
 Install the fflib-apex-mocks project
-* sfdx shane:github:src:install -c -g apex-enterprise-patterns -r fflib-apex-mocks -p sfdx-source/apex-mocks -u myScratchOrg
+* `sf shane github src install --convert --githubuser apex-enterprise-patterns --repo fflib-apex-mocks --path sfdx-source/apex-mocks --targetusername myScratchOrg`
 
 ### Install Apex Common
 Install the fflib-apex-commons project
-* sfdx shane:github:src:install -c -g apex-enterprise-patterns -r fflib-apex-common -p sfdx-source/apex-common -u myScratchOrg
+* `sf shane github src install --convert --githubuser apex-enterprise-patterns --repo fflib-apex-common --path sfdx-source/apex-common --targetusername myScratchOrg`
 
 ### Install Force-DI
 Install the force-di project
-* sfdx shane:github:src:install -c -g apex-enterprise-patterns -r force-di -p force-di -u myScratchOrg
+* `sf shane github src install --convert --githubuser apex-enterprise-patterns --repo force-di --path force-di --targetusername myScratchOrg`
 
 Here is the full command list:
 ~~~~
-sfdx force:org:create -f config/project-scratch-def.json -a myScratchOrg 
-sfdx shane:github:src:install -c -g apex-enterprise-patterns -r fflib-apex-mocks -p sfdx-source/apex-mocks -u myScratchOrg
-sfdx shane:github:src:install -c -g apex-enterprise-patterns -r fflib-apex-common -p sfdx-source/apex-common -u myScratchOrg
-sfdx shane:github:src:install -c -g apex-enterprise-patterns -r force-di -p force-di -u myScratchOrg
+sf org create scratch --wait 30 --duration-days 2 --definition-file config/project-scratch-def.json --alias myScratchOrg 
+sf shane github src install --convert --githubuser apex-enterprise-patterns --repo fflib-apex-mocks --path sfdx-source/apex-mocks --targetusername myScratchOrg
+sf shane github src install --convert --githubuser apex-enterprise-patterns --repo fflib-apex-common --path sfdx-source/apex-common --targetusername myScratchOrg
+sf shane github src install --convert --githubuser apex-enterprise-patterns --repo force-di --path force-di --targetusername myScratchOrg
 ~~~~
 
 ### Install The AT4DX code 
 Simply push the code to the scratch org
-* sfdx force:source:push
+* `sf project deploy start`
